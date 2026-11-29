@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f4f6fb">
+    <title>Kitobxon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Kitobxon">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span>Kitobxon</span>
+        </a>
+        <div class="topbar-actions">
+          <span class="demo-chip" data-i18n="demo"></span>
+          <div class="language-switch" role="group" data-i18n-aria="chooseLanguage">
+            <button type="button" class="language-button is-active" data-language="uz">UZ</button>
+            <button type="button" class="language-button" data-language="ru">RU</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="welcome">
+        <p class="eyebrow" data-i18n="eyebrow"></p>
+        <h1 data-i18n="title"></h1>
+        <p data-i18n="subtitle"></p>
+      </section>
+
+      <div class="dashboard">
+        <aside class="sidebar">
+          <p class="sidebar-label" data-i18n="workspace"></p>
+          <nav class="section-nav" id="section-nav" data-i18n-aria="mainNavigation"></nav>
+          <p class="sidebar-footnote" data-i18n="localDemo"></p>
+        </aside>
+        <main class="content-panel" id="section-content" aria-live="polite"></main>
+      </div>
+      <footer class="footer">
+        <span data-i18n="footer"></span>
+        <span class="online-indicator"><i></i><span data-i18n="localState"></span></span>
+      </footer>
+    </div>
+  </body>
+</html>
